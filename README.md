@@ -37,3 +37,19 @@ https://waimai-rider-pickup-code.liuruoyi1222.chatgpt.site/
 ## 说明
 
 课程交互原型，与美团官方服务无关联。支付和开柜均为模拟操作，不会扣款或控制真实柜体，也不会自动向顾客发送消息。请复制信息后自行粘贴发送。
+
+## 用户端方案二：专属取件码
+
+用户端方案二已放在 `docs/exclusive-code-v2/`，与骑手端独立。
+
+流程：收到骑手消息 → 查看取件码9256 → 输入9256 → 64号柜门已开。
+
+在线访问：https://liuruoyi1222-lgtm.github.io/-/exclusive-code-v2/
+
+本地运行：
+
+```sh
+python3 -m http.server 3000 --directory docs
+```
+
+访问 http://localhost:3000/exclusive-code-v2/ 。

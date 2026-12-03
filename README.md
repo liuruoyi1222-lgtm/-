@@ -53,3 +53,13 @@ python3 -m http.server 3000 --directory docs
 ```
 
 访问 http://localhost:3000/exclusive-code-v2/ 。
+
+## 用户端方案一：手机尾号查询与骑手存件信息
+
+用户端方案一源码与素材位于 `docs/phone-tail-v1/`。
+
+流程：首页取件 → 模拟扫码 → 选择订单 → 输入3238 → 未查询到订单 → 查看骑手存件信息 → 重新输入3237 → B柜12号柜门已开。
+
+在线访问：https://liuruoyi1222-lgtm.github.io/-/phone-tail-v1/
+
+本地运行 `python3 -m http.server 3000 --directory docs` 后访问 http://localhost:3000/phone-tail-v1/ 。
